@@ -564,10 +564,9 @@ A categorized and alphabetized list of OSINT tools and resources.
 - [User Searcher: Free tool to search username in network](https://www.user-searcher.com/)
 - [Username Checker](https://namecheck.bloggingehow.com)
 - [Username search tool](https://www.aware-online.com/en/osint-tools/username-search-tool/)
-- [Username Search](https://usersearch.org/)
 - [Username Search](https://www.deepfind.me/tools/social-media/username-search)
 - [username.com](https://username.com)
-- [Usersearch Premium](https://www.usersearch.io/)
+- [UserSearch](https://usersearch.com/) - Username, email and phone OSINT with integrated premium data. Some username checks need no account; full access requires an account and premium data is paid.
 - [VoIP Phone Service & Systems from Phone](https://phone.com)
 - [Welcome to nginx!](https://grep.app/)
 - [WhatsMyName Web](https://whatsmyname.app/)
@@ -822,10 +821,9 @@ A categorized and alphabetized list of OSINT tools and resources.
 - [User Searcher: Free tool to search username in network](https://www.user-searcher.com/)
 - [Username Checker](https://namecheck.bloggingehow.com)
 - [Username search tool](https://www.aware-online.com/en/osint-tools/username-search-tool/)
-- [Username Search](https://usersearch.org/)
 - [Username Search](https://www.deepfind.me/tools/social-media/username-search)
 - [username.com](https://username.com)
-- [Usersearch Premium](https://www.usersearch.io/)
+- [UserSearch](https://usersearch.com/) - Username, email and phone OSINT with integrated premium data. Some username checks need no account; full access requires an account and premium data is paid.
 - [VoIP Phone Service & Systems from Phone](https://phone.com)
 - [WhatsMyName Web](https://whatsmyname.app/)
 - [www.idcrawl.com/username-search](https://www.idcrawl.com/username-search)
